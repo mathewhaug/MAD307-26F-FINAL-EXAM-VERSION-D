@@ -1,0 +1,15 @@
+@if (session(); as session) {
+  <h1>{{ session.title }}</h1>
+  <p><strong>Track:</strong> {{ session.track }}</p>
+  <p><strong>Room:</strong> {{ session.room }}</p>
+  <p><strong>Start Time:</strong> {{ session.startTime }}</p>
+  <p><strong>Length:</strong> {{ session.durationMinutes }}</p>
+  <p><strong>Speakers:</strong> {{ session.speakers }}</p>
+  <p><strong>Level:</strong> {{ session.level }}</p>
+  <p><strong>Seats Left:</strong> {{ session.seatsLeft }}</p>
+  <p>{{ session.description }}</p>
+} @else {
+  <p>No session loaded</p>
+}
+
+<a routerLink="/">Back to sessions</a>

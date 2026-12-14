@@ -1,0 +1,13 @@
+<h1>Sessions</h1>
+
+<div class="session-grid">
+  @for (session of sessions(); track session.id) {
+    <div class="session">
+      <h2>{{ session.title }}</h2>
+      <p>{{ session.track }} - {{ session.room }}</p>
+      <p>Length: {{ session.durationMinutes }}</p>
+      <p>Speakers: {{ session.speakers }}</p>
+      <a [routerLink]="['/sessions', session.id]">View details</a>
+    </div>
+  }
+</div>

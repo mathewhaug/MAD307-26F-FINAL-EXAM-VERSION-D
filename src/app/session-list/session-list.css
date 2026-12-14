@@ -1,0 +1,15 @@
+.session-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.session {
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+.session h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
